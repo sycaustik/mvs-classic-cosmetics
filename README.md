@@ -31,3 +31,10 @@ The pack includes 28 taunts, 56 ringouts, and announcers.
 Quick Play tests against official v0.2.2 on a private relay stayed in sync.
 Vanilla displayed the default skin and default ringout. The Sunglasses taunt
 also fell back on the modded client because its asset name failed to resolve.
+
+## Sharing
+
+Please link to this repository's releases when sharing the mod. Check with
+the maintainer before reuploading the packs or publishing modified versions.
+The [add-on source repository](https://github.com/sycaustik/mvs-classic-mods)
+is the place to fork the launcher and runtime code.
