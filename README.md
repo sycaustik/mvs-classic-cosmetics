@@ -7,7 +7,7 @@ pack on its own or use both together.
 
 ## Install
 
-Set up MVS Classic v0.2.2 with its open beta import and install the
+Set up the current MVS Classic with its open beta import and install the
 [Classic Mod Installer](https://github.com/sycaustik/classic-mod-installer#set-up).
 
 ## Roster Skins
